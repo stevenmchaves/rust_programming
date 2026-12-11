@@ -17,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
+    - name: Check formatting
+      run: cargo fmt --all -- --check
+    - name: Run Clippy linter
+      run: cargo clippy --workspace --all-targets -- -D warnings
     - name: Build workspace
       run: cargo build --workspace --verbose
     - name: Run workspace tests
