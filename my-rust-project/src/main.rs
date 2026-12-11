@@ -33,10 +33,7 @@ fn main() {
                 eprintln!("Task description cannot be empty.");
                 return;
             }
-            tasks.push(Task {
-                done: false,
-                description: desc,
-            });
+            tasks.push(Task::new(desc));
             save_tasks(path, &tasks).expect("Failed to save tasks");
             println!("Added task.");
         }

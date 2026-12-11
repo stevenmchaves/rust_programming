@@ -6,8 +6,8 @@ use serde::{Deserialize, Serialize};
 #[derive(Serialize, Deserialize, Debug, PartialEq)]
 /// Define the fields of a single task: a boolean (true/false) for completion status and an owned String for the task text.
 pub struct Task {
-    pub(crate) done: bool,
-    pub(crate) description: String,
+    pub done: bool,
+    pub description: String,
 }
 
 impl Task {

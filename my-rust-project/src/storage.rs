@@ -43,6 +43,7 @@ pub fn save_tasks(path: &Path, tasks: &[Task]) -> io::Result<()> {
     fs::write(path, json)
 }
 
+#[cfg(test)]
 mod tests {
     use super::*;
     use std::env;
